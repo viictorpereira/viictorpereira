@@ -12,7 +12,7 @@ Conecto **negócios, operação e tecnologia**: entendo o problema da operação
 | [AI Review Analyzer](https://github.com/viictorpereira/ai-review-analyzer) | Analisa avaliações de clientes de delivery com IA e envia relatório priorizado ao gerente | n8n, LLM (Groq), Google Sheets, JavaScript |
 
 ### 📚 Estudos
-- **Escola da Nuvem:** labs práticos de AWS (em breve neste perfil)
+- **Escola da Nuvem:** labs práticos de AWS → [AWS Cloud Journey](https://github.com/viictorpereira/aws-cloud-journey)
 - **MBA USP:** projetos de Data Science, IA e Analytics (em breve neste perfil)
 
 ### 🛠️ Ferramentas
